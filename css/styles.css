@@ -5,9 +5,9 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #F8F7FC;
-    color: #25213A;
+    font-family: 'DM Sans', sans-serif;
+    background-color: #EBCBD8;
+    color: #513747;
 }
 
 header {
@@ -17,8 +17,57 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 20px 6%;
-    background-color: #FFFFFF;
+    background-color: #FFFBFD;
     z-index: 100;
+}
+.logo {
+    text-decoration: none;
+    color: #B77B98;
+    font-family: 'Poppins', sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-flower {
+    position: relative;
+    width: 32px;
+    height: 32px;
+}
+
+.logo-flower span {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50% 50% 50% 0;
+}
+.logo-flower span:nth-child(1) {
+    background-color: #E7A6C1;
+    top: 0;
+    left: 8px;
+}
+
+.logo-flower span:nth-child(2) {
+    background-color: #9B6BB0;
+    top: 8px;
+    right: 0;
+}
+
+.logo-flower span:nth-child(3) {
+    background-color: #F2C66D;
+    bottom: 0;
+    left: 8px;
+}
+
+.logo-flower span:nth-child(4) {
+    background-color: #83B8B0;
+    top: 8px;
+    left: 0;
 }
 
 nav {
@@ -59,13 +108,18 @@ transition: transform 0.2s ease;
 }
 
 #Start h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
     font-size: 42px;
     max-width: 850px;
     margin: 0 auto 20px;
 }
 
 #Start p {
-    font-size: 17px;
+    font-family: 'Rouge Script', cursive;
+font-size: 30px;
+font-weight: 400;
+color: #79566B;
     line-height: 1.6;
     max-width: 650px;
     margin: 0 auto;
@@ -96,13 +150,101 @@ transition: transform 0.2s ease;
     font-size: 15px;
     cursor: pointer;}
 #palette-container {
-    display: flex;
+    display: grid;
     justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
+    gap: 25px;
 }
+
+.grid-six,
+.grid-nine {
+    grid-template-columns: repeat(3, 120px);
+}
+
+.grid-eight {
+    grid-template-columns: repeat(4, 120px);
+}
+
+
 .color-circle {
     width: 120px;
     height: 120px;
     border-radius: 50%;
+    border: 3px solid #FFFFFF;
+}
+
+#saved-palettes-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.saved-palette {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.saved-palette .color-circle {
+    width: 55px;
+    height: 55px;
+    border: 2px solid #FFFFFF;
+}
+
+/* General button styles */
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(0.96);
+}
+
+/* Generate button */
+#generate-button {
+    background-color: #B77B98;
+    color: #FFFFFF;
+}
+
+/* Save palette button */
+#save-palette {
+    background-color: #83B8B0;
+    color: #FFFFFF;
+}
+
+/* Delete button */
+.saved-palette button {
+    background-color: #E7A6C1;
+    color: #513747;
+}
+
+#palette-size {
+    background-color: #FFFBFD;
+    color: #513747;
+    border: 1px solid #D8B7C8;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+#palette-size:hover {
+    border-color: #B77B98;
+}
+.hex-code {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
 }
