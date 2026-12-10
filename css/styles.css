@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F7FC;
+    color: #25213A;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background-color: #FFFFFF;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #25213A;
+    font-size: 15px;
+    font-weight: 500;
+}
+.lang-en {
+    background-color: #7950D8;
+    color: white;
+     border-radius: 8px;
+padding: 8px 12px;
+transition: transform 0.2s ease;
+}
+.language-selector button:hover {
+    transform: scale(1.05);
+}
+
+.lang-es {
+    background-color: #3685D6;
+    color: white;
+    border-radius: 8px;
+padding: 8px 12px;
+transition: transform 0.2s ease;
+}
+.language-selector button:hover {
+    transform: scale(1.05);
+}
+#Start {
+    text-align: center;
+    padding: 80px 6% 50px;
+}
+
+#Start h1 {
+    font-size: 42px;
+    max-width: 850px;
+    margin: 0 auto 20px;
+}
+
+#Start p {
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 0 auto;
+}
+#Colors {
+    text-align: center;
+    padding: 40px 6% 80px;
+}
+
+#Colors h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.palette-options {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.palette-options button {
+    padding: 12px 22px;
+    border: 1px solid #D8D1E8;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    color: #25213A;
+    font-size: 15px;
+    cursor: pointer;
+}
