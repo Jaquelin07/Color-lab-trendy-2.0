@@ -254,10 +254,11 @@ button:hover {
 @media (max-width: 768px) {
 
     header {
-        flex-direction: column;
-        gap: 12px;
-        padding: 15px 10px;
-    }
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px 10px;
+}
 
     nav {
         justify-content: center;
@@ -308,4 +309,26 @@ button:hover {
         height: auto;
         aspect-ratio: 1 / 1;
     }
+    #saved-palettes-container {
+    width: 100%;
+    padding: 0 10px;
 }
+
+.saved-palette {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.saved-palette .color-circle {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+}
+
+.saved-palette button {
+    width: 100%;
+    max-width: 120px;
+}
+
