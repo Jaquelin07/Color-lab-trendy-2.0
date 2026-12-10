@@ -4,11 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Color Lab Trendy Palette</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@400;600;700;800&family=Rouge+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
 <header>
-<a class="logo" href="#Start">Color Lab.</a>
+<a class="logo" href="#Start">
+    <span class="logo-flower">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </span>
+    <span>Color Lab.</span>
+</a>
 
    <nav>
     <a href="#Start">Home</a>
@@ -22,18 +34,35 @@
 
 <main>
 <section id="Start">
-    <h1>Discover the Trendiest Color Palettes in Just One Click</h1>
-    <p>Explore vibrant colors and create amazing combinations for your next creative project.</p>
+   <h1 id="main-title">Discover the Trendiest Color Palettes in Just One Click</h1>
+    <p>Vibrant colors and amazing combinations for your next creative project.</p>
 </section>
 <section id="Colors">
     <h2>Choose Your Palette Size</h2>
 
    <div class="palette-options">
-    <button data-size="6" class="palette-button">6 Colors</button>
-    <button data-size="8" class="palette-button">8 Colors</button>
-    <button data-size="9" class="palette-button">9 Colors</button>
+    <select id="palette-size">
+        <option value="6">6 Colors</option>
+        <option value="8">8 Colors</option>
+        <option value="9">9 Colors</option>
+    </select>
+    <div class="format-options">
+    <label for="color-format">Color Format:</label>
+    <select id="color-format">
+        <option value="hex">HEX</option>
+        <option value="hsl">HSL</option>
+    </select>
 </div>
-    <div id="palette-container"></div>
+
+    <button id="generate-button">Generate Palette</button>
+    <button id="save-palette">Save Palette</button>
+</div>
+    <div id="palette-container" class="palette-grid"></div>
+    <p id="copy-feedback" aria-live="polite"></p>
+    <section id="saved-palettes">
+    <h2>My Saved Palettes</h2>
+    <div id="saved-palettes-container"></div>
+</section>
 </section>
 <section id="Us">
     <h2>About Color Lab</h2>
@@ -43,8 +72,8 @@
 </main>
 
 <footer>
-    <p>© 2026 Color Lab. All rights reserved.</p>
-    <p>Integrated Project M1 · Created by Jaque | Full Stack Development Student at Henry.</p>
+    <p id="footer-rights">© 2026 Color Lab. All rights reserved.</p>
+    <p id="footer-credit">Integrated Project M1 · Created by Jaque | Full Stack Development Student at Henry.</p>
 </footer>
 
 <script src="./js/script.js"></script>
