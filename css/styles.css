@@ -94,5 +94,15 @@ transition: transform 0.2s ease;
     background-color: #FFFFFF;
     color: #25213A;
     font-size: 15px;
-    cursor: pointer;
+    cursor: pointer;}
+#palette-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.color-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
 }
