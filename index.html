@@ -15,8 +15,8 @@
     <a href="#Us">About us</a>
 </nav>
 <div class="language-selector">
-    <button class="lang-en">EN</button>
-    <button class="lang-es">ES</button>
+    <button id="lang-en" class="lang-en">EN</button>
+    <button id="lang-es" class="lang-es">ES</button>
 </div>
 </header>
 
@@ -28,11 +28,11 @@
 <section id="Colors">
     <h2>Choose Your Palette Size</h2>
 
-    <div class="palette-options">
-        <button>6 Colors</button>
-        <button>8 Colors</button>
-        <button>9 Colors</button>
-    </div>
+   <div class="palette-options">
+    <button data-size="6" class="palette-button">6 Colors</button>
+    <button data-size="8" class="palette-button">8 Colors</button>
+    <button data-size="9" class="palette-button">9 Colors</button>
+</div>
     <div id="palette-container"></div>
 </section>
 <section id="Us">
@@ -44,9 +44,8 @@
 
 <footer>
     <p>© 2026 Color Lab. All rights reserved.</p>
-<p>Integrated Project M1 · Created by Jaque | Full Stack Development Student at Henry.</p>
+    <p>Integrated Project M1 · Created by Jaque | Full Stack Development Student at Henry.</p>
 </footer>
 
-    
+<script src="./js/script.js"></script>
 </body>
-</html>
