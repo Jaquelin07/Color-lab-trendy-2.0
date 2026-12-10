@@ -331,4 +331,33 @@ button:hover {
     width: 100%;
     max-width: 120px;
 }
+#saved-palettes-container {
+    width: 100%;
+    padding: 0 8px;
+}
+
+.saved-palette {
+    width: 100%;
+    
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.saved-palette .color-circle {
+    width: auto;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.saved-palette button {
+    flex-shrink: 0;
+    padding: 7px 9px;
+    font-size: 11px;
+}
 
