@@ -249,64 +249,63 @@ button:hover {
     font-weight: 600;
 }
 
+
 /* Responsive design */
 @media (max-width: 768px) {
 
     header {
-       header {
-    flex-direction: column;
-    gap: 12px;
-    padding: 15px 10px;
-
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 10px;
     }
 
     nav {
-        nav {
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px 18px;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
     }
-}
-#Start {
-    padding: 50px 5% 30px;
-}
 
-#Start h1 {
-    font-size: 30px;
-}
+    #Start {
+        padding: 50px 5% 30px;
+    }
 
-#Start p {
-    font-size: 25px;
-}
+    #Start h1 {
+        font-size: 30px;
+    }
 
-#Colors {
-    padding: 30px 4% 50px;
-}
+    #Start p {
+        font-size: 25px;
+    }
 
-#Colors h2 {
-    font-size: 24px;
-}
+    #Colors {
+        padding: 30px 4% 50px;
+    }
 
-.palette-options {
-    flex-wrap: wrap;
-    gap: 10px;
-}
+    #Colors h2 {
+        font-size: 24px;
+    }
 
-#palette-container {
-    gap: 12px;
-}
+    .palette-options {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
 
-.grid-six,
-.grid-nine {
-    grid-template-columns: repeat(3, 82px);
-}
+    #palette-container {
+        gap: 12px;
+    }
 
-.grid-eight {
-    grid-template-columns: repeat(4, 58px);
-}
+    .grid-six,
+    .grid-nine {
+        grid-template-columns: repeat(3, 82px);
+    }
 
-.color-circle {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1 / 1;
+    .grid-eight {
+        grid-template-columns: repeat(4, 58px);
+    }
+
+    .color-circle {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
 }
