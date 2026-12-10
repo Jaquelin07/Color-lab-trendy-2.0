@@ -253,3 +253,9 @@ Situación: a medida que avanzaba el desarrollo, el código JavaScript fue creci
 Uso de IA: compartí el código de una versión anterior junto con el código actual para solicitar un análisis comparativo y recomendaciones técnicas.
 
 Resultado: recibí sugerencias sobre qué estructuras conservar, cuáles podían simplificarse y cómo organizar mejor la lógica. Esto me permitió continuar el desarrollo con mayor claridad.
+
+Resources/ Recursos
+
+Drive
+
+https://drive.google.com/drive/folders/1A63jf_GueIcduokIdTBC2F3l87RAOM1r
